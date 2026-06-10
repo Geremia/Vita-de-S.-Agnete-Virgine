@@ -1,0 +1,14 @@
+09/06/26, 21:10
+Statistiche del progetto
+
+                 	Segmenti	Parole	Caratteri (senza spazi)	Caratteri (con spazi)	#File	
+Totali:          	    1393	 25590	                 171198	               196056	    1	
+Restanti:        	    1393	 25590	                 171198	               196056	    1	
+Univoci:         	    1368	 25546	                 170951	               195790	    1	
+Univoci restanti:	    1368	 25546	                 170951	               195790	    1	
+
+
+Statistiche file singoli:
+
+Nome del file	Segmenti totali	Segmenti restanti	Segmenti univoci	Segmenti univoci restanti	Parole totali	Parole restanti	Parole univoche	Parole univoche restanti	Caratteri totali (senza spazi)	Caratteri rimanenti (senza spazi)	Caratteri univoci (senza spazi)	Caratteri univoci rimanenti (senza spazi)	Caratteri totali (con spazi)	Caratteri rimanenti (con spazi)	Caratteri univoci (con spazi)	Caratteri univoci rimanenti (con spazi)	
+Capua.html   	           1393	             1393	            1368	                     1368	        25590	          25590	          25546	                   25546	                        171198	                           171198	                         170951	                                   170951	                      196056	                         196056	                       195790	                                 195790	
