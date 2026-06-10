@@ -1,14 +1,14 @@
-09/06/26, 21:10
+10/06/26, 11:33
 Statistiche del progetto
 
                  	Segmenti	Parole	Caratteri (senza spazi)	Caratteri (con spazi)	#File	
-Totali:          	    1393	 25590	                 171198	               196056	    1	
-Restanti:        	    1393	 25590	                 171198	               196056	    1	
-Univoci:         	    1368	 25546	                 170951	               195790	    1	
-Univoci restanti:	    1368	 25546	                 170951	               195790	    1	
+Totali:          	    1393	 25590	                 171202	               196060	    1	
+Restanti:        	       6	     9	                     40	                   43	    1	
+Univoci:         	    1368	 25546	                 170955	               195794	    1	
+Univoci restanti:	       5	     8	                     35	                   38	    1	
 
 
 Statistiche file singoli:
 
 Nome del file	Segmenti totali	Segmenti restanti	Segmenti univoci	Segmenti univoci restanti	Parole totali	Parole restanti	Parole univoche	Parole univoche restanti	Caratteri totali (senza spazi)	Caratteri rimanenti (senza spazi)	Caratteri univoci (senza spazi)	Caratteri univoci rimanenti (senza spazi)	Caratteri totali (con spazi)	Caratteri rimanenti (con spazi)	Caratteri univoci (con spazi)	Caratteri univoci rimanenti (con spazi)	
-Capua.html   	           1393	             1393	            1368	                     1368	        25590	          25590	          25546	                   25546	                        171198	                           171198	                         170951	                                   170951	                      196056	                         196056	                       195790	                                 195790	
+Capua.html   	           1393	                6	            1368	                        5	        25590	              9	          25546	                       8	                        171202	                               40	                         170955	                                       35	                      196060	                             43	                       195794	                                     38	
